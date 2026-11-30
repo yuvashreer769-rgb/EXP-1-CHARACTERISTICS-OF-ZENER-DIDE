@@ -16,6 +16,12 @@ Zener diode – The diodes, which are designed to operate in the breakdown regio
 
 Circuit diagram (forward and reverse bias)
 
+<img width="1108" height="272" alt="WhatsApp Image 2026-11-30 at 10 07 37" src="https://github.com/user-attachments/assets/6a8b0a72-999c-4694-9fbc-01bb0d0c7d27" />
+
+
+
+
+
 Procedure / simulation reference
 
 Procedure
@@ -33,33 +39,14 @@ Reverse Bias
 10.	The breakdown voltage is noted before the breakdown and connection is changed such that lower range ammeter is included in the circuit.
 11.	Graph is drawn between Vr and Ir.
 12.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
-Observation Table
-Forward Bias	Reverse Bias
-Voltage (V)	Current (mA)	Voltage (V)	Current (mA)
+output waveform
+<img width="1108" height="321" alt="WhatsApp Image 2026-11-30 at 10 07 37 (1)" src="https://github.com/user-attachments/assets/921a54b0-4838-477f-bb7f-f4838e0b80aa" />
+
 			
 			
 			
 			
 			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-Formula
-Forward Resistance:  RF = ΔVF / ΔIF  (Ω)
-Reverse Resistance:  RR = ΔVR / ΔIR  (Ω)
-Calculation
-Forward Resistance:
-RF = [(0.74 − 0.73) / (3.30 − 2.53)] × 10³ ≈ 12 Ω
-Reverse Resistance:
-RR = [(5.12 − 5.11) / (1.87 − 1.37)] × 10³ = 20 Ω
+		
 Result
 Thus the Zener diode characteristics were studied.
